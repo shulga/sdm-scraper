@@ -1,0 +1,99 @@
+{
+  "search_term": "vitamins",
+  "extraction_method": "api_discovery_and_direct_calls",
+  "extraction_timestamp": "2025-08-10 00:11:33",
+  "page_title": "Buy offers Products Online | Shoppers Drug Mart",
+  "page_url": "https://www.shoppersdrugmart.ca/shop/categories/offers/c/FS-Offers?q=vitamins&showInStock=true&page=1&sort=top-rated",
+  "discovery_summary": {
+    "api_urls_from_source": 40,
+    "api_urls_from_scripts": 16,
+    "json_objects_in_scripts": 1,
+    "global_data_objects": 1,
+    "total_products_found": 0
+  },
+  "discovered_apis": {
+    "from_source": [
+      "https://www.shoppersdrugmart.ca/shop/l-oreal-paris/c/L%27OREAL?nav=/brands/lorealparismostsearched",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/11154363511/?random=1754795479642&amp;cv=11&amp;fst=1754795479642&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;en=gtag.config&amp;gtm=45be5861v9188596812z8810659246za200zb810659246zd810659246xec&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105033763~105033765~105103161~105103163~105113531~105135708~105135710&amp;u_w=800&amp;u_h=600&amp;url=https%3A%2F%2Fwww.shoppersdrugmart.ca%2Fshop%2Fcategories%2Foffers%2Fc%2FFS-Offers%3Fq%3Dvitamins%26showInStock%3Dtrue%26page%3D1%26sort%3Dtop-rated&amp;ref=https%3A%2F%2Fwww.shoppersdrugmart.ca%2F&amp;hn=www.googleadservices.com&amp;frm=0&amp;tiba=Buy%20offers%20Products%20Online%20%7C%20Shoppers%20Drug%20Mart&amp;npa=0&amp;pscdl=noapi&amp;auid=247848018.1754795473&amp;uaa=&amp;uab=&amp;uafvl=&amp;uamb=0&amp;uam=&amp;uap=Linux&amp;uapv=&amp;uaw=0&amp;fledge=1&amp;data=event%3Dgtag.config&amp;rfmt=3&amp;fmt=4",
+      "https://www.shoppersdrugmart.ca/shop/clarins/c/CLARINS?nav=/brands/clarinsmostsearched",
+      "/api/api/7007147/display_quo_brush_leaderboard_en_v2/display_quo_brush_leaderboard_en.jpg?imwidth=45.5rem",
+      "https://www.shoppersdrugmart.ca/health/pharmacy-tests/cholesterol-lipid-instore-rapid-test-near-me?nav=/health/pharmacy-tests/cholesterol",
+      "https://storage.googleapis.com/bb-react-frontend/static/kameleoon-anti-flicker.js",
+      "https://resource.ecdrsvc.com/api/api/7007147/display_quo_brush_leaderboard_en_v2/display_quo_brush_leaderboard_en.jpg?imwidth=45.5rem",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/11548801822/?random=1754795479848&amp;cv=11&amp;fst=1754795479848&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;en=gtag.config&amp;gtm=45be5861z8810659246za200zb810659246zd810659246xec&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105033763~105033765~105103161~105103163~105135708~105135710&amp;u_w=800&amp;u_h=600&amp;url=https%3A%2F%2Fwww.shoppersdrugmart.ca%2Fshop%2Fcategories%2Foffers%2Fc%2FFS-Offers%3Fq%3Dvitamins%26showInStock%3Dtrue%26page%3D1%26sort%3Dtop-rated&amp;ref=https%3A%2F%2Fwww.shoppersdrugmart.ca%2F&amp;hn=www.googleadservices.com&amp;frm=0&amp;tiba=Buy%20offers%20Products%20Online%20%7C%20Shoppers%20Drug%20Mart&amp;npa=0&amp;pscdl=noapi&amp;auid=247848018.1754795473&amp;uaa=&amp;uab=&amp;uafvl=&amp;uamb=0&amp;uam=&amp;uap=Linux&amp;uapv=&amp;uaw=0&amp;fledge=1&amp;data=event%3Dgtag.config&amp;rfmt=3&amp;fmt=4",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/974619985/?random=1754795479773&amp;cv=11&amp;fst=1754795479773&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;en=gtag.config&amp;gtm=45be5861z8810659246za200zb810659246zd810659246xec&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=101509157~103116026~103200004~103233427~104527907~104528500~104684208~104684211~104948813~105033763~105033765~105103161~105103163~105135708~105135710&amp;u_w=800&amp;u_h=600&amp;url=https%3A%2F%2Fwww.shoppersdrugmart.ca%2Fshop%2Fcategories%2Foffers%2Fc%2FFS-Offers%3Fq%3Dvitamins%26showInStock%3Dtrue%26page%3D1%26sort%3Dtop-rated&amp;ref=https%3A%2F%2Fwww.shoppersdrugmart.ca%2F&amp;hn=www.googleadservices.com&amp;frm=0&amp;tiba=Buy%20offers%20Products%20Online%20%7C%20Shoppers%20Drug%20Mart&amp;npa=0&amp;pscdl=noapi&amp;auid=247848018.1754795473&amp;uaa=&amp;uab=&amp;uafvl=&amp;uamb=0&amp;uam=&amp;uap=Linux&amp;uapv=&amp;uaw=0&amp;fledge=1&amp;data=event%3Dgtag.config&amp;rfmt=3&amp;fmt=4",
+      "https://storage.googleapis.com/bb-react-frontend/static/opt-wrapper.js",
+      "https://assets-platform.loblaws.ca/ldp-core-web-prod/production/ldp/view-resolver-sdm/2.19.0/dist/static/css/9335.chunk.css",
+      "https://www.shoppersdrugmart.ca/shop/categories/HairCare/StylingProductsAndTreatments/c/57186?nav=/shop/categories/HairCare/StylingProductsAndTreatments",
+      "https://bat.bing.com/action/0?ti=5129391&amp;tm=gtm002&amp;Ver=2&amp;mid=a0d7e704-477a-4d8d-99b0-8a4ee4e38757&amp;bo=1&amp;sid=acd80e50759711f091b87d468161c9e2&amp;vid=acd82090759711f0898f2115546d97f2&amp;vids=0&amp;msclkid=N&amp;pi=918639831&amp;lg=en-US&amp;sw=800&amp;sh=600&amp;sc=24&amp;tl=Buy%20offers%20Products%20Online%20%7C%20Shoppers%20Drug%20Mart&amp;p=https%3A%2F%2Fwww.shoppersdrugmart.ca%2Fshop%2Fcategories%2Foffers%2Fc%2FFS-Offers%3Fq%3Dvitamins%26showInStock%3Dtrue%26page%3D1%26sort%3Dtop-rated&amp;r=https%3A%2F%2Fwww.shoppersdrugmart.ca%2F&amp;lt=2057&amp;evt=pageLoad&amp;sv=1&amp;cdb=AQET&amp;rn=442307",
+      "https://www.shoppersdrugmart.ca/shop/estee-lauder/c/ESTEE?nav=shop/all-brands/mostsearchedcerave",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/878918031/?random=1754795480111&amp;cv=11&amp;fst=1754795480111&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;en=gtag.config&amp;gtm=45be5861v9217531602z8810659246za200zb810659246zd810659246xec&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105033763~105033765~105103161~105103163~105135708~105135710&amp;u_w=800&amp;u_h=600&amp;url=https%3A%2F%2Fwww.shoppersdrugmart.ca%2Fshop%2Fcategories%2Foffers%2Fc%2FFS-Offers%3Fq%3Dvitamins%26showInStock%3Dtrue%26page%3D1%26sort%3Dtop-rated&amp;ref=https%3A%2F%2Fwww.shoppersdrugmart.ca%2F&amp;hn=www.googleadservices.com&amp;frm=0&amp;tiba=Buy%20offers%20Products%20Online%20%7C%20Shoppers%20Drug%20Mart&amp;npa=0&amp;pscdl=noapi&amp;auid=247848018.1754795473&amp;uaa=&amp;uab=&amp;uafvl=&amp;uamb=0&amp;uam=&amp;uap=Linux&amp;uapv=&amp;uaw=0&amp;fledge=1&amp;data=event%3Dgtag.config&amp;rfmt=3&amp;fmt=4",
+      "https://www.shoppersdrugmart.ca/shop/e-l-f-cosmetics/c/ELF%2CCOSMETICS?nav=/brands/elfcosmeticsmostsearched",
+      "https://www.shoppersdrugmart.ca/shop/yves-saint-laurent/c/YVES?nav=/brands/mostsearchedyves-saint-laurent",
+      "https://td.doubleclick.net/td/rul/974619985?random=1754795479773&amp;cv=11&amp;fst=1754795479773&amp;fmt=3&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;en=gtag.config&amp;gtm=45be5861z8810659246za200zb810659246zd810659246xec&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=101509157~103116026~103200004~103233427~104527907~104528500~104684208~104684211~104948813~105033763~105033765~105103161~105103163~105135708~105135710&amp;u_w=800&amp;u_h=600&amp;url=https%3A%2F%2Fwww.shoppersdrugmart.ca%2Fshop%2Fcategories%2Foffers%2Fc%2FFS-Offers%3Fq%3Dvitamins%26showInStock%3Dtrue%26page%3D1%26sort%3Dtop-rated&amp;ref=https%3A%2F%2Fwww.shoppersdrugmart.ca%2F&amp;hn=www.googleadservices.com&amp;frm=0&amp;tiba=Buy%20offers%20Products%20Online%20%7C%20Shoppers%20Drug%20Mart&amp;npa=0&amp;pscdl=noapi&amp;auid=247848018.1754795473&amp;uaa=&amp;uab=&amp;uafvl=&amp;uamb=0&amp;uam=&amp;uap=Linux&amp;uapv=&amp;uaw=0&amp;fledge=1&amp;data=event%3Dgtag.config",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/941229570/?random=1754795479751&amp;cv=11&amp;fst=1754795479751&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;en=gtag.config&amp;gtm=45be5861z8810659246za200zb810659246zd810659246xec&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=101509157~103116026~103200004~103233427~104527907~104528500~104684208~104684211~104948813~105033766~105033768~105103161~105103163~105135708~105135710&amp;u_w=800&amp;u_h=600&amp;url=https%3A%2F%2Fwww.shoppersdrugmart.ca%2Fshop%2Fcategories%2Foffers%2Fc%2FFS-Offers%3Fq%3Dvitamins%26showInStock%3Dtrue%26page%3D1%26sort%3Dtop-rated&amp;ref=https%3A%2F%2Fwww.shoppersdrugmart.ca%2F&amp;hn=www.googleadservices.com&amp;frm=0&amp;tiba=Buy%20offers%20Products%20Online%20%7C%20Shoppers%20Drug%20Mart&amp;npa=0&amp;pscdl=noapi&amp;auid=247848018.1754795473&amp;uaa=&amp;uab=&amp;uafvl=&amp;uamb=0&amp;uam=&amp;uap=Linux&amp;uapv=&amp;uaw=0&amp;data=event%3Dgtag.config&amp;rfmt=3&amp;fmt=4",
+      "https://www.shoppersdrugmart.ca/shop/byoma/c/BYOMA?nav=/brands/byomamostsearched",
+      "https://www.onetrust.com/products/cookie-consent/",
+      "https://td.doubleclick.net/td/rul/16469008383?random=1754795479546&amp;cv=11&amp;fst=1754795479546&amp;fmt=3&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;en=gtag.config&amp;gtm=45be5861v9181371086z8810659246za200zb810659246zd810659246xec&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105033763~105033765~105103161~105103163~105135708~105135710&amp;u_w=800&amp;u_h=600&amp;url=https%3A%2F%2Fwww.shoppersdrugmart.ca%2Fshop%2Fcategories%2Foffers%2Fc%2FFS-Offers%3Fq%3Dvitamins%26showInStock%3Dtrue%26page%3D1%26sort%3Dtop-rated&amp;ref=https%3A%2F%2Fwww.shoppersdrugmart.ca%2F&amp;hn=www.googleadservices.com&amp;frm=0&amp;tiba=Buy%20offers%20Products%20Online%20%7C%20Shoppers%20Drug%20Mart&amp;npa=0&amp;pscdl=noapi&amp;auid=247848018.1754795473&amp;uaa=&amp;uab=&amp;uafvl=&amp;uamb=0&amp;uam=&amp;uap=Linux&amp;uapv=&amp;uaw=0&amp;fledge=1&amp;data=event%3Dgtag.config",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/16469008383/?random=1754795479546&amp;cv=11&amp;fst=1754795479546&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;en=gtag.config&amp;gtm=45be5861v9181371086z8810659246za200zb810659246zd810659246xec&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105033763~105033765~105103161~105103163~105135708~105135710&amp;u_w=800&amp;u_h=600&amp;url=https%3A%2F%2Fwww.shoppersdrugmart.ca%2Fshop%2Fcategories%2Foffers%2Fc%2FFS-Offers%3Fq%3Dvitamins%26showInStock%3Dtrue%26page%3D1%26sort%3Dtop-rated&amp;ref=https%3A%2F%2Fwww.shoppersdrugmart.ca%2F&amp;hn=www.googleadservices.com&amp;frm=0&amp;tiba=Buy%20offers%20Products%20Online%20%7C%20Shoppers%20Drug%20Mart&amp;npa=0&amp;pscdl=noapi&amp;auid=247848018.1754795473&amp;uaa=&amp;uab=&amp;uafvl=&amp;uamb=0&amp;uam=&amp;uap=Linux&amp;uapv=&amp;uaw=0&amp;fledge=1&amp;data=event%3Dgtag.config&amp;rfmt=3&amp;fmt=4",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/945523231/?random=1754795479693&amp;cv=11&amp;fst=1754795479693&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;en=gtag.config&amp;gtm=45be5861v9101691978z8810659246za200zb810659246zd810659246xec&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105033766~105033768~105103161~105103163~105113532~105135708~105135710~105231380~105231382&amp;u_w=800&amp;u_h=600&amp;url=https%3A%2F%2Fwww.shoppersdrugmart.ca%2Fshop%2Fcategories%2Foffers%2Fc%2FFS-Offers%3Fq%3Dvitamins%26showInStock%3Dtrue%26page%3D1%26sort%3Dtop-rated&amp;ref=https%3A%2F%2Fwww.shoppersdrugmart.ca%2F&amp;hn=www.googleadservices.com&amp;frm=0&amp;tiba=Buy%20offers%20Products%20Online%20%7C%20Shoppers%20Drug%20Mart&amp;npa=0&amp;pscdl=noapi&amp;auid=247848018.1754795473&amp;uaa=&amp;uab=&amp;uafvl=&amp;uamb=0&amp;uam=&amp;uap=Linux&amp;uapv=&amp;uaw=0&amp;data=event%3Dgtag.config&amp;rfmt=3&amp;fmt=4",
+      "/api/api/7007147/display_quo_brush_leaderboard_en_v2/display_quo_brush_leaderboard_en.jpg 45.5rem",
+      "https://td.doubleclick.net/td/rul/878918031?random=1754795480111&amp;cv=11&amp;fst=1754795480111&amp;fmt=3&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;en=gtag.config&amp;gtm=45be5861v9217531602z8810659246za200zb810659246zd810659246xec&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105033763~105033765~105103161~105103163~105135708~105135710&amp;u_w=800&amp;u_h=600&amp;url=https%3A%2F%2Fwww.shoppersdrugmart.ca%2Fshop%2Fcategories%2Foffers%2Fc%2FFS-Offers%3Fq%3Dvitamins%26showInStock%3Dtrue%26page%3D1%26sort%3Dtop-rated&amp;ref=https%3A%2F%2Fwww.shoppersdrugmart.ca%2F&amp;hn=www.googleadservices.com&amp;frm=0&amp;tiba=Buy%20offers%20Products%20Online%20%7C%20Shoppers%20Drug%20Mart&amp;npa=0&amp;pscdl=noapi&amp;auid=247848018.1754795473&amp;uaa=&amp;uab=&amp;uafvl=&amp;uamb=0&amp;uam=&amp;uap=Linux&amp;uapv=&amp;uaw=0&amp;fledge=1&amp;data=event%3Dgtag.config",
+      "https://www.shoppersdrugmart.ca/shop/dyson/c/DYSON?nav=/brands/dysonmostsearched",
+      "https://www.shoppersdrugmart.ca/shop/brands/cerave/c/CERAVE?nav=shop/all-brands/mostsearchedcerave",
+      "https://td.doubleclick.net/td/rul/11154363511?random=1754795479642&amp;cv=11&amp;fst=1754795479642&amp;fmt=3&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;en=gtag.config&amp;gtm=45be5861v9188596812z8810659246za200zb810659246zd810659246xec&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105033763~105033765~105103161~105103163~105113531~105135708~105135710&amp;u_w=800&amp;u_h=600&amp;url=https%3A%2F%2Fwww.shoppersdrugmart.ca%2Fshop%2Fcategories%2Foffers%2Fc%2FFS-Offers%3Fq%3Dvitamins%26showInStock%3Dtrue%26page%3D1%26sort%3Dtop-rated&amp;ref=https%3A%2F%2Fwww.shoppersdrugmart.ca%2F&amp;hn=www.googleadservices.com&amp;frm=0&amp;tiba=Buy%20offers%20Products%20Online%20%7C%20Shoppers%20Drug%20Mart&amp;npa=0&amp;pscdl=noapi&amp;auid=247848018.1754795473&amp;uaa=&amp;uab=&amp;uafvl=&amp;uamb=0&amp;uam=&amp;uap=Linux&amp;uapv=&amp;uaw=0&amp;fledge=1&amp;data=event%3Dgtag.config",
+      "https://api.bluecore.com/triggermail.js/",
+      "https://assets-platform.loblaws.ca/ldp-core-web-prod/production/ldp/view-resolver-sdm/2.19.0/dist/static/css/1310.chunk.css",
+      "https://www.shoppersdrugmart.ca/shop/lancome/c/LANCOME?nav=/brands/lancomemostsearched",
+      "https://td.doubleclick.net/td/rul/11548801822?random=1754795479848&amp;cv=11&amp;fst=1754795479848&amp;fmt=3&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;en=gtag.config&amp;gtm=45be5861z8810659246za200zb810659246zd810659246xec&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105033763~105033765~105103161~105103163~105135708~105135710&amp;u_w=800&amp;u_h=600&amp;url=https%3A%2F%2Fwww.shoppersdrugmart.ca%2Fshop%2Fcategories%2Foffers%2Fc%2FFS-Offers%3Fq%3Dvitamins%26showInStock%3Dtrue%26page%3D1%26sort%3Dtop-rated&amp;ref=https%3A%2F%2Fwww.shoppersdrugmart.ca%2F&amp;hn=www.googleadservices.com&amp;frm=0&amp;tiba=Buy%20offers%20Products%20Online%20%7C%20Shoppers%20Drug%20Mart&amp;npa=0&amp;pscdl=noapi&amp;auid=247848018.1754795473&amp;uaa=&amp;uab=&amp;uafvl=&amp;uamb=0&amp;uam=&amp;uap=Linux&amp;uapv=&amp;uaw=0&amp;fledge=1&amp;data=event%3Dgtag.config",
+      "https://resource.ecdrsvc.com/api/api/7007147/display_quo_brush_leaderboard_en_v2/display_quo_brush_leaderboard_en.jpg 45.5rem",
+      "https://www.shoppersdrugmart.ca/health/pharmacy-tests/a1c-blood-sugar-instore-rapid-test-near-me?nav=/health/pharmacy-tests/a1c",
+      "https://www.shoppersdrugmart.ca/shop/categories/personal-care/oral-care/oral-care-products/c/57253?nav=/shop/categories/personal-care/oral-care/oral-care-products",
+      "https://www.shoppersdrugmart.ca/shop/la-roche-posay/c/LA%2CROCHE%2CPOSAY?nav=shop/all-brands/larocheposaymostsearched",
+      "https://api.bluecore.com/triggermail.js/beauty_boutique.js",
+      "https://www.shoppersdrugmart.ca/shop/nyx-professional-makeup/c/NYX?nav=/brands/nyxmostsearched",
+      "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/942102971/?random=1754795479588&amp;cv=11&amp;fst=1754795479588&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;en=gtag.config&amp;gtm=45be5861v869245079z8810659246za200zb810659246zd810659246xec&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=101509157~103116026~103200004~103233427~104527907~104528501~104684208~104684211~104948813~105033766~105033768~105103161~105103163~105113531~105135708~105135710&amp;u_w=800&amp;u_h=600&amp;url=https%3A%2F%2Fwww.shoppersdrugmart.ca%2Fshop%2Fcategories%2Foffers%2Fc%2FFS-Offers%3Fq%3Dvitamins%26showInStock%3Dtrue%26page%3D1%26sort%3Dtop-rated&amp;ref=https%3A%2F%2Fwww.shoppersdrugmart.ca%2F&amp;hn=www.googleadservices.com&amp;frm=0&amp;tiba=Buy%20offers%20Products%20Online%20%7C%20Shoppers%20Drug%20Mart&amp;npa=0&amp;pscdl=noapi&amp;auid=247848018.1754795473&amp;uaa=&amp;uab=&amp;uafvl=&amp;uamb=0&amp;uam=&amp;uap=Linux&amp;uapv=&amp;uaw=0&amp;data=event%3Dgtag.config&amp;rfmt=3&amp;fmt=4"
+    ],
+    "from_scripts": [
+      "https://www.shoppersdrugmart.ca/health/pharmacy-tests/a1c-blood-sugar-instore-rapid-test-near-me?nav=/health/pharmacy-tests/a1c",
+      "https://www.shoppersdrugmart.ca/health/pharmacy-tests/cholesterol-lipid-instore-rapid-test-near-me?nav=/health/pharmacy-tests/cholesterol",
+      "https://www.shoppersdrugmart.ca/shop/categories/HairCare/StylingProductsAndTreatments/c/57186?nav=/shop/categories/HairCare/StylingProductsAndTreatments",
+      "https://www.shoppersdrugmart.ca/shop/categories/personal-care/oral-care/oral-care-products/c/57253?nav=/shop/categories/personal-care/oral-care/oral-care-products",
+      "https://www.shoppersdrugmart.ca/shop/byoma/c/BYOMA?nav=/brands/byomamostsearched",
+      "https://www.shoppersdrugmart.ca/shop/brands/cerave/c/CERAVE?nav=shop/all-brands/mostsearchedcerave",
+      "https://www.shoppersdrugmart.ca/shop/clarins/c/CLARINS?nav=/brands/clarinsmostsearched",
+      "https://www.shoppersdrugmart.ca/shop/dyson/c/DYSON?nav=/brands/dysonmostsearched",
+      "https://www.shoppersdrugmart.ca/shop/e-l-f-cosmetics/c/ELF%2CCOSMETICS?nav=/brands/elfcosmeticsmostsearched",
+      "https://www.shoppersdrugmart.ca/shop/estee-lauder/c/ESTEE?nav=shop/all-brands/mostsearchedcerave",
+      "https://www.shoppersdrugmart.ca/shop/la-roche-posay/c/LA%2CROCHE%2CPOSAY?nav=shop/all-brands/larocheposaymostsearched",
+      "https://www.shoppersdrugmart.ca/shop/lancome/c/LANCOME?nav=/brands/lancomemostsearched",
+      "https://www.shoppersdrugmart.ca/shop/l-oreal-paris/c/L%27OREAL?nav=/brands/lorealparismostsearched",
+      "https://www.shoppersdrugmart.ca/shop/nyx-professional-makeup/c/NYX?nav=/brands/nyxmostsearched",
+      "https://www.shoppersdrugmart.ca/shop/yves-saint-laurent/c/YVES?nav=/brands/mostsearchedyves-saint-laurent",
+      "https://storage.googleapis.com/bb-react-frontend/static/kameleoon-anti-flicker.js"
+    ],
+    "tested_apis": [
+      "https://www.shoppersdrugmart.ca/api/search?q=vitamins",
+      "https://www.shoppersdrugmart.ca/api/products?q=vitamins",
+      "https://www.shoppersdrugmart.ca/api/v1/products?query=vitamins",
+      "https://www.shoppersdrugmart.ca/api/v1/search?q=vitamins",
+      "https://www.shoppersdrugmart.ca/shop/api/search?q=vitamins",
+      "https://www.shoppersdrugmart.ca/graphql"
+    ]
+  },
+  "products": [],
+  "script_json_data": [
+    {
+      "data": {
+        "env": "production",
+        "name": "sdm-web",
+        "version": "latest"
+      },
+      "scriptIndex": 54,
+      "source": "script_tag"
+    }
+  ],
+  "global_data_keys": [
+    "__NEXT_DATA__"
+  ]
+}

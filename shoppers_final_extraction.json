@@ -1,0 +1,18 @@
+{
+  "search_term": "vitamins",
+  "extraction_method": "deep_nextjs_analysis",
+  "extraction_timestamp": "2025-08-10 00:32:32",
+  "page_url": "https://www.shoppersdrugmart.ca/shop/categories/offers/c/FS-Offers?q=vitamins&showInStock=true&page=1&sort=top-rated",
+  "analysis_summary": {
+    "total_findings": 0,
+    "promising_findings": 0,
+    "products_extracted": 0
+  },
+  "top_data_sources": [],
+  "nextjs_structure": {
+    "hasPageProps": false,
+    "hasProps": false,
+    "topLevelKeys": []
+  },
+  "products": []
+}

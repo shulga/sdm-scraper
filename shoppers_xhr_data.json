@@ -1,0 +1,12 @@
+{
+  "search_term": "vitamins",
+  "extraction_method": "xhr_hijacking",
+  "extraction_timestamp": "2025-08-09 23:40:11",
+  "total_api_requests": 0,
+  "total_api_responses": 0,
+  "product_apis_found": [],
+  "total_products_extracted": 0,
+  "products": [],
+  "captured_requests": [],
+  "captured_responses_metadata": []
+}

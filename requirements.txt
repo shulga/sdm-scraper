@@ -1,0 +1,4 @@
+scrapy==2.11.2
+scrapy-playwright==0.0.34
+playwright==1.45.0
+playwright-stealth==1.0.6
